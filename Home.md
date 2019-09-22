@@ -1,0 +1,43 @@
+# Setup
+
+If you're being lazy, *and don't yet have WooCommerce installed*, you can use
+our [CITADEL Merchant WooCommerce Bundle][bundle].
+
+[bundle]: https://github.com/phelephant/woo-citadel-bundle
+
+## Download and install WordPress, WooCommerce and StoreFront
+
+Install WordPress, WooCommerce and StoreFront themes as you would normally do.
+
+## Sign up for CITADEL Merchant account
+
+https://citadel.li/merchant
+
+### Create new APP
+
+In the CITADEL Merchant Dashboard create a new App.
+You will receive **public** and **secret** API keys. Write those down.
+
+### Verify your website URL
+
+In the CITADEL Merchant Dashboard, add, and verify your website URL.
+
+You can skip this step, but your users will see a warning on the invoice pages, so it's recommended you do it.
+
+### Install CITADEL Merchant Payment Gateway
+
+Search for "WooCommerce CITADEL Merchant Gateway" it in the WordPress plugin repository and click `Install`. If you want to download/install manually, use [this](https://wordpress.org/plugins/woo-citadelmerchant/) link.
+
+### Setup CITADEL Gateway
+
+![WooCommerce Settings](https://ps.w.org/woo-citadelmerchant/assets/screenshot-1.png)
+
+In your WordPress admin panel, go to `WooCommerce -> Settings -> Payments`, find "CITADEL Merchant" and click `Manage`.
+
+![CITADEL Settings](https://ps.w.org/woo-citadelmerchant/assets/screenshot-2.png)
+
+Enter your **secret** and **public** API Keys into the relevant fields and click `Save changes`.
+
+### Done!
+
+That's it! Your WooCommerce store should now be ready to accept payments via CITADEL Gateway.
