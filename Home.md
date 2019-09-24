@@ -23,8 +23,7 @@ You will receive **public** and **secret** API keys. Write those down.
 In the CITADEL Merchant Dashboard, add, and verify your website URL.
 
 CITADEL Merchant will issue you a token, e.g. `CLbHa7EaUJmCwS59wBLtqW2dfi0SQVdL`,
-used for verifying your URL. This token should appear somewhere on your main page
-(on the URL you are verifying).
+which should appear somewhere on your main page (on the URL you are verifying).
 
 You could temporarily edit the StoreFront theme, by finding and adjusting
 the "Theme Header" `header.php` file.
@@ -38,7 +37,7 @@ which appears on the main page, temporarily pasting this token as text.
 
 You should delete this token/revert your changes after verification is over.
 
-### Install CITADEL Merchant Payment Gateway
+## Install CITADEL Merchant Payment Gateway
 
 Search for "WooCommerce CITADEL Merchant Gateway" in the WordPress plugin repository and click `Install`. If you want to download/install manually, use [this](https://wordpress.org/plugins/woo-citadelmerchant/) link.
 
