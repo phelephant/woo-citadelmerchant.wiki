@@ -23,17 +23,20 @@ You will receive **public** and **secret** API keys. Write those down.
 In the CITADEL Merchant Dashboard, add, and verify your website URL.
 
 CITADEL Merchant will issue you a token, e.g. `CLbHa7EaUJmCwS59wBLtqW2dfi0SQVdL`,
-used for verifying your URL. You may use any WordPress variable (like Site Title),
-but this token must appear on the root page of your URL.
+used for verifying your URL. This token should appear somewhere on your main page
+(on the URL you are verifying).
 
-One way is to temporarily edit the StoreFront theme, by finding and adjusting
+You could temporarily edit the StoreFront theme, by finding and adjusting
 the "Theme Header" `header.php` file.
 
 ![Theme Editor](https://ps.w.org/woo-citadelmerchant/assets/screenshot-4.png)
 
 *Be careful to place your token into HTML part of the template, not the PHP part!*
 
-You may/should delete this token after verification is over.
+Another way would be to edit any content or site-wide variable (like "Site Title"),
+which appears on the main page, temporarily pasting this token as text.
+
+You should delete this token/revert your changes after verification is over.
 
 ### Install CITADEL Merchant Payment Gateway
 
@@ -53,8 +56,8 @@ Enter your **secret** and **public** API Keys into the relevant fields and click
 
 That's it! Your WooCommerce store should now be ready to accept payments via CITADEL Gateway.
 
-## If something goes wrong.
+## If something goes wrong
 
-You can see the errors in the WooCommerce error log.
+You might want to inspect the WooCommerce error log.
 
 ![Errog Log](https://ps.w.org/woo-citadelmerchant/assets/screenshot-3.png)
