@@ -40,7 +40,7 @@ You should delete this token/revert your changes after verification is over.
 
 ### Install CITADEL Merchant Payment Gateway
 
-Search for "WooCommerce CITADEL Merchant Gateway" it in the WordPress plugin repository and click `Install`. If you want to download/install manually, use [this](https://wordpress.org/plugins/woo-citadelmerchant/) link.
+Search for "WooCommerce CITADEL Merchant Gateway" in the WordPress plugin repository and click `Install`. If you want to download/install manually, use [this](https://wordpress.org/plugins/woo-citadelmerchant/) link.
 
 ### Setup CITADEL Gateway
 
